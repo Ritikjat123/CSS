@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+.navList{
+    display: flex;
+    background-color: rgb(5, 5, 5);
+    list-style: none;
+    justify-content: end;
+    
+}
+.navList li{
+    padding-right: 12px;
+}
+.mainhead{
+    background-color: rgb(177, 189, 189);
+    position: sticky;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(37, 37, 29);
+    font-style: italic;
+}
+.headPara{
+      background-color: rgb(177, 189, 189);
+      font-style: italic;
+      text-decoration: double;
+      padding-left: 0.8%;
+      color: #501d5c;
+}
+.head{
+    border: 10px solid black;
+    height: 200px;
+    width: 200px;
+    background-color: rgb(23, 23, 23);
+    position: relative;
+    border-radius: 50%;
+  
+}
+.eye1{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(247, 245, 245);
+    position: absolute;
+    border: 3px solid black;
+    top: 20%;
+    left: 10%;
+    border-radius: 100%;
+}
+.eye2{
+
+     height: 50px;
+    width: 50px;
+    background-color: rgb(255, 252, 252);
+    position: absolute;
+    border: 3px solid black;
+    top: 20%;
+    left: 63%;
+    border-radius: 100%;
+}
+.leftball{
+    height: 20px;
+    width: 20px;
+    background-color: rgb(27, 26, 26);
+    position: relative;
+    border: 3px solid black;
+    top: 30%;
+    left: 40%;
+    border-radius: 100%;
+}
+.rightball{
+    height: 20px;
+    width: 20px;
+    background-color: rgb(27, 26, 26);
+    position: relative;
+    border: 3px solid black;
+    top: 30%;
+    left: 40%;
+    border-radius: 100%;
+}
+.mouth{
+    background-color: red;
+    position: absolute;
+    width:50px;
+    height: 40px;
+    top: 70%;
+    left: 64px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.neck{
+    background-color: black;
+    height: 40px;
+    width: 40px;
+    position: relative;
+    left: 80px;
+    top: -20px;
+}
+.body{   background-color: black;
+    height: 200px;
+    width: 200px;
+    position: relative;
+  color: white;
+    top: -20px;
+}
+.hair{
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    position: absolute;
+    height: 160px;
+    width: 200px;
+    background-color: rgb(21, 22, 23);
+}
+.developer{
+    position: sticky;
+    
+}
+.developerbody{
+    height: 1vh;
+}
