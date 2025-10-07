@@ -1,0 +1,124 @@
+*{  
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+.main-div{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 40px;
+    width: 100%;
+    margin: 0 auto;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+   rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+     rgba(0, 0, 0, 0.17) 0px 12px 13px,
+      rgba(0, 0, 0, 0.09) 0px -3px 5px;
+   background-color: white;
+   position: sticky;
+   top: 0;
+   z-index: 1;
+   background:transparent;
+   
+}
+#logo-img{ 
+    position: relative;
+    top: -15px;
+   height: 100%;
+   width: 10%;
+   font-size: 33px;
+   font-weight: bold;
+   font-family:cursive;
+   font-style: italic;
+}
+.nav-bar{
+      display: flex;
+    height: 100%;
+    width: 90%;
+    align-content: center;
+    justify-content: space-between;
+    position: relative;
+    top: 10px;
+    
+}
+.nav-items{
+        display: flex;
+     justify-content: center;
+    align-content: center;
+    width:40em ;
+    height: 100%;
+
+    justify-content: space-around;
+    
+}
+.right-nav-item{
+    display: flex;
+}
+.nav-right{
+    width: 10em;
+    display: flex;
+    justify-content: space-around;
+}
+.main-page-content{
+    width: 100%;
+    display: flex;
+    position: relative;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.main-text{
+    width: 40%;
+    justify-items: center;
+}
+#vivo-main-model{
+    font-size: 80px;
+    
+}
+#color-main-text{
+    color: rgb(138, 87, 26);
+    font-weight: bolder;
+}
+.img-xfold{
+    
+    width: 90%;
+    height: 80%;
+    margin: 0 auto;
+      box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+   rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+     rgba(0, 0, 0, 0.17) 0px 12px 13px,
+      rgba(0, 0, 0, 0.09) 0px -3px 5px;
+      border-radius: 20%;
+      margin: 20px;
+
+}
+.third-mob-img{
+    
+    width: 90%;
+    height: 80%;
+    margin: 0 auto;
+      box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+   rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+     rgba(0, 0, 0, 0.17) 0px 12px 13px,
+      rgba(0, 0, 0, 0.09) 0px -3px 5px;
+      border-radius: 50px;
+      margin: 20px;
+}
+#xfold-imgtg{
+    border-radius: 40px;
+}
+#third-imgtg{
+    border-radius: 30px;
+    width: 100%;
+    height: 100%;
+}
+
+
+
